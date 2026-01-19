@@ -1,1 +1,3 @@
 "tekstowy" 
+"flik" 
+"flik" 
